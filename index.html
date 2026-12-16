@@ -197,75 +197,87 @@
           flyttstädning till vardaglig hemstädning.</p>
       </div>
 
-      <div class="gallery-filters" role="group" aria-label="Filtrera galleriet">
-        <button type="button" class="filter-btn is-active" data-filter="all">Alla</button>
-        <button type="button" class="filter-btn" data-filter="flyttstadning">Flyttstädning</button>
-        <button type="button" class="filter-btn" data-filter="hemstadning">Hemstädning</button>
+      <div class="gallery-filters" role="tablist" aria-label="Välj kategori">
+        <button type="button" class="filter-btn" data-filter="flyttstadning" role="tab" aria-selected="false">Flyttstädning</button>
+        <button type="button" class="filter-btn" data-filter="hemstadning" role="tab" aria-selected="false">Hemstädning</button>
+        <button type="button" class="filter-btn" data-filter="grovstadning" role="tab" aria-selected="false">Grovstädning</button>
       </div>
 
-      <div class="gallery-grid" id="gallery-grid">
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-1-kok.jpg" alt="Nystädat kök med diskho efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-1-vardagsrum.jpg" alt="Ljust och rent vardagsrum efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-1-badrum.jpg" alt="Helt rent badrum med dusch och toalett efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-1-dusch.jpg" alt="Rengjord dusch och tvättnisch efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-1-ugn.jpg" alt="Inbyggd ugn och mikro putsad efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-1-handfat.jpg" alt="Blankpolerat badrumshandfat efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-1-koksbank.jpg" alt="Avtorkad köksbänk och fläkt efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-2-rum.jpg" alt="Tomt och städat rum efter flytt" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-2-kok.jpg" alt="Långt kök helt rengjort efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-2-diskbank.jpg" alt="Diskbänk och köksskåp putsade efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="flyttstadning">
-          <img src="assets/work/flyttstadning-2-badrum.jpg" alt="Rent badrum med badkar efter flyttstädning" loading="lazy">
-          <span class="gallery-tag">Flyttstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="hemstadning">
-          <img src="assets/work/hemstadning-matplats.jpg" alt="Dammfri matplats efter hemstädning" loading="lazy">
-          <span class="gallery-tag">Hemstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="hemstadning">
-          <img src="assets/work/hemstadning-sovrum.jpg" alt="Städat sovrum efter hemstädning" loading="lazy">
-          <span class="gallery-tag">Hemstädning</span>
-        </button>
-        <button type="button" class="gallery-item" data-category="hemstadning">
-          <img src="assets/work/hemstadning-kok.jpg" alt="Avtorkat kök efter hemstädning" loading="lazy">
-          <span class="gallery-tag">Hemstädning</span>
-        </button>
+      <p class="arbete-hint" id="arbete-hint">Välj en kategori ovan för att se bilderna.</p>
+
+      <div class="arbete-panel" data-panel="flyttstadning" hidden>
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-1-kok.jpg" alt="Nystädat kök med diskho efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-1-vardagsrum.jpg" alt="Ljust och rent vardagsrum efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-1-badrum.jpg" alt="Helt rent badrum med dusch och toalett efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-1-dusch.jpg" alt="Rengjord dusch och tvättnisch efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-1-ugn.jpg" alt="Inbyggd ugn och mikro putsad efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-1-handfat.jpg" alt="Blankpolerat badrumshandfat efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-1-koksbank.jpg" alt="Avtorkad köksbänk och fläkt efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-2-rum.jpg" alt="Tomt och städat rum efter flytt" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-2-kok.jpg" alt="Långt kök helt rengjort efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-2-diskbank.jpg" alt="Diskbänk och köksskåp putsade efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-2-badrum.jpg" alt="Rent badrum med badkar efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-3-fonster.jpg" alt="Putsat fönster och fönsterbräda efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-3-toalett.jpg" alt="Blänkande ren toalett efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-3-flakt.jpg" alt="Avtorkad köksfläkt efter flyttstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/flyttstadning-3-tvattstuga.jpg" alt="Städad tvättstuga och badrum efter flyttstädning" loading="lazy">
+          </button>
+        </div>
       </div>
 
-      <div class="before-after">
-        <h3>Grovstädning – före och efter</h3>
-        <p class="section-lead">Mögel och smuts i badrummet var inget problem – här är resultatet
-          efter en grundlig grovstädning.</p>
+      <div class="arbete-panel" data-panel="hemstadning" hidden>
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item">
+            <img src="assets/work/hemstadning-matplats.jpg" alt="Dammfri matplats efter hemstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/hemstadning-sovrum.jpg" alt="Städat sovrum efter hemstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/hemstadning-kok.jpg" alt="Avtorkat kök efter hemstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/hemstadning-badrum.jpg" alt="Rengjort badrum efter hemstädning" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item">
+            <img src="assets/work/hemstadning-sovrum2.jpg" alt="Städat sovrum och vardagsrum efter hemstädning" loading="lazy">
+          </button>
+        </div>
+      </div>
+
+      <div class="arbete-panel" data-panel="grovstadning" hidden>
+        <p class="panel-lead">Mögel och smuts var inget problem – här är resultatet efter en
+          grundlig grovstädning.</p>
 
         <div class="ba-grid">
           <div class="ba-pair">
@@ -295,12 +307,6 @@
             </figure>
             <figure class="ba-figure">
               <img src="assets/work/grovstadning-efter-3.jpg" alt="Rent tak och hörn, efter grovstädning" loading="lazy">
-              <figcaption class="ba-tag ba-tag-after">Efter</figcaption>
-            </figure>
-          </div>
-          <div class="ba-pair ba-pair-single">
-            <figure class="ba-figure">
-              <img src="assets/work/grovstadning-efter-dusch.jpg" alt="Hel dusch, helt ren efter grovstädning" loading="lazy">
               <figcaption class="ba-tag ba-tag-after">Efter</figcaption>
             </figure>
           </div>

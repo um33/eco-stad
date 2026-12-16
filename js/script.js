@@ -83,17 +83,23 @@
     sections.forEach(function (s) { navObserver.observe(s); });
   }
 
-  /* ---------- Vårt arbete: gallery filter ---------- */
+  /* ---------- Vårt arbete: category tabs ---------- */
   var filterBtns = document.querySelectorAll(".filter-btn");
   var galleryItems = document.querySelectorAll(".gallery-item");
+  var arbetePanels = document.querySelectorAll(".arbete-panel");
+  var arbeteHint = document.getElementById("arbete-hint");
   filterBtns.forEach(function (btn) {
     btn.addEventListener("click", function () {
-      filterBtns.forEach(function (b) { b.classList.remove("is-active"); });
+      filterBtns.forEach(function (b) {
+        b.classList.remove("is-active");
+        b.setAttribute("aria-selected", "false");
+      });
       btn.classList.add("is-active");
-      var filter = btn.getAttribute("data-filter");
-      galleryItems.forEach(function (item) {
-        var match = filter === "all" || item.getAttribute("data-category") === filter;
-        item.hidden = !match;
+      btn.setAttribute("aria-selected", "true");
+      if (arbeteHint) arbeteHint.hidden = true;
+      var target = btn.getAttribute("data-filter");
+      arbetePanels.forEach(function (panel) {
+        panel.hidden = panel.getAttribute("data-panel") !== target;
       });
     });
   });
