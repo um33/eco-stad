@@ -177,6 +177,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .main-nav a:hover::after, .main-nav a.active::after { width: 100%; }
 
+.header-call { white-space: nowrap; }
 .header-cta { margin-left: 8px; }
 
 .nav-toggle {
@@ -532,6 +533,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .main-nav li { border-bottom: 1px solid rgba(58,69,80,0.06); }
   .main-nav a { display: block; padding: 14px 0; }
   .header-cta { display: none; }
+  .header-call-text { display: none; }
+  .header-call { padding: 0.65em; border-radius: 50%; }
   .nav-toggle { display: flex; }
   .hero { min-height: 0; }
   .hero-media img { object-position: center 18%; }
