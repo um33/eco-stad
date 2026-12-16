@@ -83,6 +83,54 @@
     sections.forEach(function (s) { navObserver.observe(s); });
   }
 
+  /* ---------- Vårt arbete: gallery filter ---------- */
+  var filterBtns = document.querySelectorAll(".filter-btn");
+  var galleryItems = document.querySelectorAll(".gallery-item");
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(function (b) { b.classList.remove("is-active"); });
+      btn.classList.add("is-active");
+      var filter = btn.getAttribute("data-filter");
+      galleryItems.forEach(function (item) {
+        var match = filter === "all" || item.getAttribute("data-category") === filter;
+        item.hidden = !match;
+      });
+    });
+  });
+
+  /* ---------- Vårt arbete: lightbox ---------- */
+  var lightbox = document.getElementById("lightbox");
+  var lightboxImg = document.getElementById("lightbox-img");
+  var lightboxClose = document.getElementById("lightbox-close");
+
+  function openLightbox(src, alt) {
+    if (!lightbox || !lightboxImg) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = alt || "";
+    lightbox.hidden = false;
+  }
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.hidden = true;
+    lightboxImg.src = "";
+  }
+
+  galleryItems.forEach(function (item) {
+    item.addEventListener("click", function () {
+      var img = item.querySelector("img");
+      if (img) openLightbox(img.src, img.alt);
+    });
+  });
+  if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+  if (lightbox) {
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && lightbox && !lightbox.hidden) closeLightbox();
+  });
+
   /* ---------- Contact form ---------- */
   /* Submits via FormSubmit (https://formsubmit.co) — a backend-less form
      relay: whatever the visitor types is emailed straight to the address
